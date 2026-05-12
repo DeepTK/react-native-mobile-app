@@ -1,0 +1,10 @@
+---
+description: Use pnpm for this repository (installs, scripts, dlx).
+alwaysApply: true
+---
+
+# Package manager
+
+- Prefer **pnpm** for dependency installs (`pnpm install`, `pnpm add`, `pnpm add -D`) and for running project scripts (`pnpm run …`).
+- Use **`pnpm dlx`** instead of `npx` when running one-off CLIs (for example EAS: `pnpm dlx eas-cli@latest`).
+- The repo declares `packageManager` in `package.json`; keep lockfiles consistent with pnpm.
